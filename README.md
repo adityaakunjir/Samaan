@@ -49,9 +49,9 @@ flowchart LR
 - **Frontend:** Next.js (React), TypeScript, HTML, CSS
 - **Tools/Cloud:** Azure App Service, Azure Static Web Apps, Swagger/OpenAPI, Git/GitHub
 
-## Demo Walkthrough (Suggested)
+## Demo Walkthrough 
 - Customer: Login → Browse → Cart → Checkout → My Orders → Order Details
 - Merchant: Login → Products → Orders → Update Status
 
 ## License
-MIT (recommended)
+MIT 
