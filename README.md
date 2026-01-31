@@ -5,7 +5,7 @@ A full‑stack grocery delivery platform with **Customer** and **Merchant** web 
 ## Live Demo
 - **Customer App:** https://ashy-rock-061d16910.2.azurestaticapps.net
 - **Merchant App:** https://lemon-moss-0d0bd3010.6.azurestaticapps.net
-- **Backend Swagger:** https://samaan-api.azurewebsites.net/swagger
+- **Backend Swagger:** https://samaan-api.azurewebsites.net/swagger/index.html
 
 ## Repositories
 - **Backend API (.NET 8):** https://github.com/adityaakunjir/samaan-api
